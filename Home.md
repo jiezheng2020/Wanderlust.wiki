@@ -1,45 +1,38 @@
-# API-Routes
+# Welcome to the Wanderlust!
 
-This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
+Wanderlust, a [MeetUp] inspired project, is a platform for travelers to find and build communities. Users will be able to search for events and groups that interest them. Wanderlust's vision is to combine traveling and meeting new people to inspire learning new things, finding support, and getting out of their comfort zones.
 
-## Filter
+## [API Documentation]
 
-* A logged in user may filter through games through specified filter options.
+API routes that return JSON and that will be used by the frontend routes for
+accessing the database from the backend
 
-  * `POST/games/api`
+## [Database Schema]
 
-## Rating
+Schema of the PostgresQL database
 
-* A logged in user may add, edit, or delete a rating they have made to a game and see it update without having to refresh the page.
+## [Frontend Routes]
 
-  * `POST /games/:id/`
-  * `PUT /games/:id/`
-  * `DELETE /games/:id/`
+Routes that return an HTML page that the user can interact with
 
-## Review
+## [MVP Features List]
 
-* A logged in user may add, edit, or delete a review they have made to a game and see it update without having to refresh the page.
-  
-  * `POST /games/:id/`
-  * `PUT /games/:id/`
-  * `DELETE /games/:id/`
+List of features needed for the minimum viable product, MVP
 
-## Adding a Custom Game Collection
+## [User Stories and Acceptance Criteria]
 
-* A logged in user may add a custom game collection in addition to the default collections.
+List of user stories for each feature and their respective acceptance criteria
 
-  * `POST /mygames/libraries/add`
-  * `DELETE /mygames/libraries/:libraryId/delete`
+[Goodreads]: https://www.meetup.com/
 
-## Adding to Custom Game Collection
+[MVP Features List]: ./MVP-Features-List
 
-* A logged in user may add a game to their existing game collection, which by default includes All, Played, and Currently Playing, but with an option to create a custom game collection.
+[User Stories and Acceptance Criteria]: ./user-stories
 
-  * `POST /mygames/libraries/:libraryId/:gameId/add`
-  * `PUT /mygames/:gameId/played`
-  * `DELETE /mygames/libraries/:libraryId/:gameId/delete`
-  * `DELETE /mygames/:gameId/delete`
+[Database Schema]: ./database-schema
 
+[Frontend Routes]: ./frontend-routes
 
-  
+[API Documentation]: ./api-documentation
+
 
