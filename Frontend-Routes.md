@@ -10,16 +10,16 @@ This page displays the default home screen to unauthorized users with a nav bar 
 
 ## /signup
 
-### Sign Up page
+### Sign Up Modal
 
-This page will render a form for a user to create an account
+This page will render a modal for a user to create an account
 
 * `GET /signup`
 * `POST /signup`
 
 ## /login
 
-### Sign Up page
+### Login page
 
 This page will render a form for a user to log into an existing account
 
