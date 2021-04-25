@@ -23,7 +23,7 @@ List of features needed for the minimum viable product, MVP
 
 List of user stories for each feature and their respective acceptance criteria
 
-[Goodreads]: https://www.meetup.com/
+[MeetUp]: https://www.meetup.com/
 
 [MVP Features List]: ./MVP-Features-List
 
