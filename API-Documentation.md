@@ -13,8 +13,8 @@ This web app uses the following API routes to dynamically update the page to cre
 * All users can see a specific event's description, host, and list of attendees
 * Authorized users will be able to request to join an event, unauthorized users will not have this feature
 
-  * `GET /groups/:id/`
-  * `POST /groups/:id/`
+  * `GET /events/:id/`
+  * `POST /events/:id/`
 
 
 ## Groups
