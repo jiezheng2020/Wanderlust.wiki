@@ -11,6 +11,16 @@
 | image          | string    | not null              |
 
 ## `groups`
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null, unique      |
+| location    | string    | not null              |
+| organizerId | string    | not null              |
+| description | text      | not null              |
+| image       | string    | not null              |
+
 ## `groupMembers`
 ## `groupCalendars`
 ## `comments`
