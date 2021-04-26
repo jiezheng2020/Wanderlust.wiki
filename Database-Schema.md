@@ -21,6 +21,8 @@
 | description | text      | not null              |
 | image       | string    | not null              |
 
+* `organizerId` references `users` table
+
 ## `groupMembers`
 
 | column name | data type | details               |
@@ -28,6 +30,9 @@
 | id          | integer   | not null, primary key |
 | groupId     | integer   | not null, foreign key |
 | userId      | integer   | not null, foreign key |
+
+* `userId` references `users` table
+* `groupId` references `groups` table
 
 ## `groupCalendars`
 
@@ -37,6 +42,9 @@
 | eventId     | integer   | not null, foreign key |
 | groupId     | integer   | not null, foreign key |
 
+* `eventId` references `events` table
+* `groupId` references `groups` table
+
 ## `comments`
 
 | column name | data type | details               |
@@ -45,6 +53,9 @@
 | eventId     | integer   | not null, foreign key |
 | userId      | integer   | not null, foreign key |
 | body        | string    | not null              |
+
+* `eventId` references `events` table
+* `userId` references `users` table
 
 ## `events`
 
@@ -58,6 +69,9 @@
 | groupId     | integer   | not null, foreign key |
 | hostId      | integer   | not null, foreign key |
 
+* `groupId` references `groups` table
+* `hostId` references `users` table
+
 ## `eventAttendees`
 
 | column name | data type | details               |
@@ -65,3 +79,6 @@
 | id          | integer   | not null, primary key |
 | eventId     | integer   | not null, foreign key |
 | userId      | integer   | not null, foreign key |
+
+* `userId` references `users` table
+* `eventId` references `events` table
