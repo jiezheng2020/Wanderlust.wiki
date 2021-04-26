@@ -9,3 +9,10 @@
 | email          | string    | not null, unique      |
 | hashedPassword | string    | not null              |
 | image          | string    | not null              |
+
+## `groups`
+## `groupMembers`
+## `groupCalendars`
+## `comments`
+## `events`
+## `eventAttendees`
