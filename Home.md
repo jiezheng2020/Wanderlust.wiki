@@ -19,10 +19,6 @@ Routes that return an HTML page that the user can interact with
 
 List of features needed for the minimum viable product, MVP
 
-## [User Stories and Acceptance Criteria]
-
-List of user stories for each feature and their respective acceptance criteria
-
 [MeetUp]: https://www.meetup.com/
 
 [MVP Features List]: ./MVP-Features-List
