@@ -31,6 +31,7 @@ This web app uses the following API routes to dynamically update the page to cre
   * `GET /groups/:id/`
   * `POST /groups/:id/`
 
+
 ##Comments 
 
 * Authorized users will be able to add, edit, and delete a comment on a specific event, unauthorized users will not have this feature
