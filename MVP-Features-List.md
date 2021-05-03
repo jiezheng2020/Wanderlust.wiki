@@ -28,4 +28,5 @@ Wanderlust, a MeetUp inspired project, is a platform for travelers to find and b
 
 ## 5. Bonus Features
 
-* Searching based on location
+* Searching based on location, time, name
+* Owner deleting groups/events that already have attendees/members
