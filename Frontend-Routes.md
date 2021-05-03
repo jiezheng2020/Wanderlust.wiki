@@ -76,11 +76,5 @@ This page displays a specific group to all users. Logged in users can join the g
 
 This page displays a user profile page. The page renders events/groups the users are apart of or own. Users can delete groups or events they are listed as a attendee/member.
 
-## /group 
-
-### Specific Group Page
-
-This page displays a specific group to all users. Logged in users can join the group.
-
 * `GET /user-profile`
 * `DELETE /user-profile`
