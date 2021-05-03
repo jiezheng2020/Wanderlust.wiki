@@ -41,5 +41,11 @@ This web app uses the following API routes to dynamically update the page to cre
   * `PUT /event/:id/`
   * `DELETE /event/:id/`
 
+## User Profile
+
+* Authorized users will be able to view their profile, and unjoin and event or group they're in
+
+ * `DELETE /user-profile`
+
 
 
