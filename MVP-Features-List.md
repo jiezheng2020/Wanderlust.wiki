@@ -28,7 +28,7 @@ Wanderlust, a MeetUp inspired project, is a platform for travelers to find and b
 
 ## 5. Comments
 
-* All users can view comments on a specific event
+* All users can view comments on a specific event.
 * Logged in users can add, edit, and delete their own comments.
 
 ## 6. Bonus Features
