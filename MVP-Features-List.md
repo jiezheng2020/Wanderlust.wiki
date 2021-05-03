@@ -26,7 +26,12 @@ Wanderlust, a MeetUp inspired project, is a platform for travelers to find and b
 * Logged in users can choose to leave a group.
 * Logged out users will not be able to access this feature.
 
-## 5. Bonus Features
+## 5. Comments
+
+* All users can view comments on a specific event
+* Logged in users can add, edit, and delete their own comments.
+
+## 6. Bonus Features
 
 * Searching based on location, time, name
 * Owner deleting groups/events that already have attendees/members
