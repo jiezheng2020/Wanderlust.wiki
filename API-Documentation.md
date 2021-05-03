@@ -6,12 +6,12 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * All users can see a list of all events.
 
-  * `GET /events/`
+  * `GET /events/all`
 
 ## Accessing Event Features
 
 * All users can see a specific event's description, host, and list of attendees
-* Authorized users will be able to request to join an event, unauthorized users will not have this feature
+* Authorized users will be able to join an event, unauthorized users will not have this feature
 
   * `GET /events/:id/`
   * `POST /events/:id/`
@@ -21,14 +21,24 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * All users can see a list of all groups
 
-  * `GET /groups/`
+  * `GET /groups/all`
 
 ## Accessing Group Features
 
 * All users can see a specific group's description, organizer, members, as well as upcoming events
-* Authorized users will be able to request to join a group, unauthorized users will not have this feature
+* Authorized users will be able to join a group, unauthorized users will not have this feature
 
   * `GET /groups/:id/`
   * `POST /groups/:id/`
+
+##Comments 
+
+* Authorized users will be able to add, edit, and delete a comment on a specific event, unauthorized users will not have this feature
+
+  * `GET /event/:id/`
+  * `POST /event/:id/`
+  * `PUT /event/:id/`
+  * `DELETE /event/:id/`
+
 
 
